@@ -24,7 +24,7 @@ A Flask prototype that records a short microphone sample, extracts audio feature
 ## Repository Contents
 
 ```text
-projects/
+audio-emotion-recognition/
 ├── app.py           # Flask routes, feature extraction, and inference
 ├── features.csv     # Feature data used to fit the scaler and label encoder
 ├── my_model.h5      # Saved Keras model
@@ -52,8 +52,8 @@ templates/
 ## Installation
 
 ```bash
-git clone https://github.com/manikantavinay/projects.git
-cd projects
+git clone https://github.com/manikantavinay/audio-emotion-recognition.git
+cd audio-emotion-recognition
 python -m venv .venv
 source .venv/bin/activate
 ```
